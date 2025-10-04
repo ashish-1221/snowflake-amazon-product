@@ -1,0 +1,1 @@
+{"snowflake-vpc-id":["vpc-0b11bd63e98d9e8ea"],"snowflake-egress-vpc-ids":[{"id":"vpc-04d1da3d3201a794b","expires":"2025-12-31T23:59:59Z","purposes":["generic"]},{"id":"vpc-0b11bd63e98d9e8ea","expires":"2025-12-31T23:59:59Z","purposes":["generic"]}]}
